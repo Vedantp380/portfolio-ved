@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="VP logo">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#34d399"/></linearGradient></defs>
+  <rect width="128" height="128" rx="32" fill="#07111f"/>
+  <circle cx="64" cy="64" r="48" fill="url(#g)"/>
+  <text x="64" y="77" text-anchor="middle" font-size="44" font-family="Arial, sans-serif" font-weight="800" fill="#07111f">VP</text>
+</svg>
